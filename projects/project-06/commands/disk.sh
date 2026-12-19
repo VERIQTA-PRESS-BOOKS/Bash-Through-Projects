@@ -1,4 +1,4 @@
-# Bash in Practice
+# Bash Through Projects
 # Project 06 — Filesystem assessment module
 
 collect_disk_json() {

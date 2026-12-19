@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Bash in Practice
+# Bash Through Projects
 # Project 06 — CLI integration validation
 
 test_dir=$(

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Bash in Practice
+# Bash Through Projects
 # Project 04 — Automated Batch File Processing Utility
 
 # Configure predictable filename discovery.

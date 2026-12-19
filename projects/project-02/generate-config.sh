@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # Generate a configuration file from interactive input.
-# Bash in Practice — Project 02.
+# Bash Through Projects — Project 02.
 
 config_file="config/application.conf"
 

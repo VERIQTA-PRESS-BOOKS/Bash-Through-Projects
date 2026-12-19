@@ -1,4 +1,4 @@
-# Bash in Practice
+# Bash Through Projects
 # Project 06 — Application help interface
 
 show_help() {

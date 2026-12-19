@@ -1,5 +1,5 @@
 setup() {
-    P10="${P10_ROOT:-$HOME/bash-in-practice/projects/project-10}"
+    P10="${P10_ROOT:-$HOME/bash-projects/projects/project-10}"
 
     CONFIGCTL="$P10/bin/configctl"
     POLICY="$P10/policies/production.json"

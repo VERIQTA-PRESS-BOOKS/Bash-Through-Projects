@@ -1,5 +1,5 @@
 setup() {
-    P12="${P12_ROOT:-$HOME/bash-in-practice/projects/project-12}"
+    P12="${P12_ROOT:-$HOME/bash-projects/projects/project-12}"
 
     HEALTHCTL="$P12/bin/healthctl"
 

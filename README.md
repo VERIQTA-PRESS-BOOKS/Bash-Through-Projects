@@ -9,6 +9,6 @@ Source files, fixtures, and checks for the fifteen projects in *Bash Through Pro
 
 ## License
 
-The original companion materials in this repository are available under the [MIT License](LICENSE). Keep the copyright and license notices when distributing copies or substantial portions.
+Copyright © 2027 Ann Ogechi Felix. All rights reserved. [Companion terms](LICENSE) permit authorized readers to run the supplied files as provided for private study. Modification, redistribution, and resale require written permission.
 
 The separately published book is copyright © 2027 Ann Ogechi Felix and is governed by its own copyright notice.

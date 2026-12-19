@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Bash in Practice — Project 04
+# Bash Through Projects — Project 04
 # Automated batch processing validation
 
 set -o pipefail

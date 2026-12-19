@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Bash in Practice
+# Bash Through Projects
 # Project 05 — Logging library validation
 
 test_dir=$(

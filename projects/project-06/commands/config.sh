@@ -1,4 +1,4 @@
-# Bash in Practice
+# Bash Through Projects
 # Project 06 — Configuration validation module
 
 command_config() {

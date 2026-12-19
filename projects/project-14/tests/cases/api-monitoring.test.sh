@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 setup() {
-    PROJECT14_ROOT="$HOME/bash-in-practice/projects/project-14"
+    PROJECT14_ROOT="$HOME/bash-projects/projects/project-14"
 
     APIMON="$PROJECT14_ROOT/bin/apimon"
 

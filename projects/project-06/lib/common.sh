@@ -1,4 +1,4 @@
-# Bash in Practice
+# Bash Through Projects
 # Project 06 — Shared application utilities
 
 readonly EXIT_SUCCESS=0

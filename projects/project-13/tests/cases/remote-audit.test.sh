@@ -1,5 +1,5 @@
 setup() {
-    P13="${P13_ROOT:-$HOME/bash-in-practice/projects/project-13}"
+    P13="${P13_ROOT:-$HOME/bash-projects/projects/project-13}"
 
     APP="$P13/bin/auditctl"
     FIXTURES="$P13/fixtures/baseline"
