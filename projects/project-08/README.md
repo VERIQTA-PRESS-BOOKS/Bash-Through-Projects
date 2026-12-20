@@ -10,4 +10,6 @@ Open [`bin/logctl`](bin/logctl) and select **Raw** to copy or download it. For a
 - [Fixtures](fixtures/) — [`generate-fixtures.sh`](fixtures/generate-fixtures.sh)
 - [Validation](tests/) — [`test-logctl.sh`](tests/test-logctl.sh)
 
+Generate the test datasets using the book’s fixture step before running the validation script.
+
 [All projects](../) · [Companion home](../../)

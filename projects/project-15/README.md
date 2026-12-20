@@ -11,4 +11,6 @@ Open [`bin/deployctl`](bin/deployctl) and select **Raw** to copy or download it.
 - [Validation](tests/) — [`test-deployctl.sh`](tests/test-deployctl.sh)
 - [Lab application](application/) — [`server.py`](application/server.py)
 
+Prepare the release fixtures in the book’s disposable lab before running the deployment validation script.
+
 [All projects](../) · [Companion home](../../)

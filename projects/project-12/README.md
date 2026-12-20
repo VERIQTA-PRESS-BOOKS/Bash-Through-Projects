@@ -11,4 +11,6 @@ Open [`bin/healthctl`](bin/healthctl) and select **Raw** to copy or download it.
 - [Experiments](experiments/) — [`consume-health.sh`](experiments/consume-health.sh)
 - [Validation](tests/) — [`test-healthctl.sh`](tests/test-healthctl.sh)
 
+Run the book’s fixture generation step before using the lab assessment suite.
+
 [All projects](../) · [Companion home](../../)

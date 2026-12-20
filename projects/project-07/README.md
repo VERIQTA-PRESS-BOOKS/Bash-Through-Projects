@@ -12,4 +12,6 @@ Open [`bin/backupctl`](bin/backupctl) and select **Raw** to copy or download it.
 - [Validation](tests/) — [`test-backupctl.sh`](tests/test-backupctl.sh)
 - [Sample service files](source/)
 
+Run the book’s source-fixture preparation before validation. [`prepare-source.sh`](fixtures/prepare-source.sh) creates the empty directory used by the recovery check. Git does not store empty directories.
+
 [All projects](../) · [Companion home](../../)

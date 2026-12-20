@@ -11,4 +11,6 @@ Open [`bin/auditctl`](bin/auditctl) and select **Raw** to copy or download it. F
 - [Validation](tests/) — [`test-auditctl.sh`](tests/test-auditctl.sh)
 - [Remote collector](remote/) — [`collect-inventory.sh`](remote/collect-inventory.sh)
 
+Run the book’s fixture generation step before using the fixture-only audit suite.
+
 [All projects](../) · [Companion home](../../)

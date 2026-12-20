@@ -11,4 +11,6 @@ Open [`bin/apimon`](bin/apimon) and select **Raw** to copy or download it. For a
 - [Experiments](experiments/) — [`consume-monitoring.sh`](experiments/consume-monitoring.sh), [`worker-failure.sh`](experiments/worker-failure.sh)
 - [Validation](tests/) — [`test-apimon.sh`](tests/test-apimon.sh)
 
+Start the loopback fixture server as directed in the book before running the validation script.
+
 [All projects](../) · [Companion home](../../)
