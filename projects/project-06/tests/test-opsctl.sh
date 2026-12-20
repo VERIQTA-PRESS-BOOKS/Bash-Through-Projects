@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 
-# Bash Through Projects
 # Project 06 — CLI integration validation
 
 test_dir=$(
@@ -332,7 +331,8 @@ run_test "Unavailable configuration" test_missing_configuration
 run_test "Filename containing spaces" test_filename_with_spaces
 run_test "Configuration not executed" test_configuration_not_executed
 run_test "Report generation" test_report_generation
-run_test "Report overwrite protection" test_report_overwrite_protection
+run_test "Report overwrite protection" \
+    test_report_overwrite_protection
 run_test "Authorized report replacement" test_report_force
 run_test "Report symbolic-link rejection" test_report_symlink
 run_test "Unavailable report directory" test_report_missing_directory

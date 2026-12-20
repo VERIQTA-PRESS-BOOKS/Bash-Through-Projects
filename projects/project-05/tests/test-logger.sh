@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 
-# Bash Through Projects
 # Project 05 — Logging library validation
 
 test_dir=$(
@@ -307,7 +306,8 @@ test_record_format() {
     log_close || return 1
 
     grep -Eq \
-        '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z level=INFO app=format-test pid=[0-9]+ message=ready$' \
+        '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z'\
+' level=INFO app=format-test pid=[0-9]+ message=ready$' \
         "$logfile"
 }
 

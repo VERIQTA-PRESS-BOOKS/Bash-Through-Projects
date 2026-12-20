@@ -1,27 +1,14 @@
 # Project 11 · Automated Bash Testing Framework
 
-Discover test cases and run them in separate working directories. Start with [`bin/testctl`](bin/testctl).
+Open [`bin/testctl`](bin/testctl) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
 
-## Run the lab
+## Supporting files
 
-From the repository root, run:
+- [Additional commands](bin/) — [`validate-project`](bin/validate-project)
+- [Modules](lib/) — [`assertions.sh`](lib/assertions.sh), [`executor.sh`](lib/executor.sh), [`mocks.sh`](lib/mocks.sh)
+- [Fixtures](fixtures/) — [`capacity.txt`](fixtures/capacity.txt)
+- [Experiments](experiments/)
+- [Validation](tests/) — [`verify-framework.sh`](tests/verify-framework.sh)
+- [GitHub Actions lab files](.github/workflows/)
 
-```bash
-cd projects/project-11
-./bin/testctl list tests/cases
-./bin/testctl run tests/cases --timeout 15
-```
-
-The normal cases pass; the framework verification below also checks controlled failure, skip, error, and timeout cases.
-
-## Verify the project
-
-From this project directory:
-
-```bash
-./tests/verify-framework.sh
-```
-
-With ShellCheck and Bats installed, run `./bin/validate-project` for the full validation gate. See [the example workflow](.github/workflows/validate.yml) for a standalone project checkout.
-
-[All projects](../) · [Lab setup and troubleshooting](../../resources/)
+[All projects](../) · [Companion home](../../)

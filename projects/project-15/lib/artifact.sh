@@ -217,13 +217,13 @@ prepare_release() {
     chmod 400 "$STAGING_DIR/payload/"* ||
         return "$EXIT_INTERNAL"
 
-    # A cross-directory rename needs write access to the moved directory.
+    # Renaming across directories requires write access.
     mv -T -- "$STAGING_DIR/payload" "$destination" ||
         return "$EXIT_INTERNAL"
 
     if ! chmod 500 -- "$destination"; then
         rm -rf -- "$destination" ||
-            error "Cannot remove unpublished release directory: $destination"
+            error "Cannot remove unpublished release: $destination"
         return "$EXIT_INTERNAL"
     fi
 

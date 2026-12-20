@@ -77,8 +77,8 @@ inspect_server() {
             > "$directory/inventory.json" ||
             return 1
 
-        printf '%s\n' \
-            '{"state":"NOT_EVALUATED","complete":false,"findings":[]}' \
+        printf '{"state":"NOT_EVALUATED",%s}\n' \
+            '"complete":false,"findings":[]' \
             > "$directory/audit.json" ||
             return 1
     fi

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # Disk Usage Monitoring and Alerting Tool
-# Bash Through Projects — Project 03
+# Project 03
 
 set -o pipefail
 

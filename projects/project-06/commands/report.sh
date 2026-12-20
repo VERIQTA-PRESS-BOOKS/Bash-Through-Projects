@@ -1,4 +1,3 @@
-# Bash Through Projects
 # Project 06 — Infrastructure report generation
 
 command_report() (

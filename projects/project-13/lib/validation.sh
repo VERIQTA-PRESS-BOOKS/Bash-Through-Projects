@@ -181,7 +181,10 @@ validate_response() {
 
             (.collected_at |
                 type == "string" and
-                test("^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$")
+                test(
+                    "^[0-9]{4}-[0-9]{2}-[0-9]{2}T" +
+                    "[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                )
             ) and
 
             (.hostname | nullable_string) and

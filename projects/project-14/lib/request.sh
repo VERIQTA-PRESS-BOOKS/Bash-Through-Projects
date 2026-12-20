@@ -158,7 +158,6 @@ execute_request() (
 
     return 0
 )
-
 is_retryable() {
     local curl_status=$1
     local http_status=$2

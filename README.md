@@ -1,11 +1,14 @@
 # Bash Through Projects
 
-Source files, fixtures, and checks for the fifteen projects in *Bash Through Projects: Implementation and Engineering Experience* by Ann Ogechi Felix, published by VERIQTA PRESS.
+Companion source files for *Bash Through Projects: Implementation and Engineering Experience* by Ann Ogechi Felix, published by VERIQTA PRESS.
 
-1. [Prepare an Ubuntu lab](resources/).
-2. [Find your project by number](projects/).
-3. Follow the printed build steps in your own workspace. Use the matching README for prerequisites, fixtures, and validation commands.
-4. Run the normal case before testing a controlled failure. Record the output and exit status before cleaning up.
+## Find and copy a script
+
+1. Open the [project file index](projects/) and choose the number shown in the book.
+2. Select a script, then select **Raw** to copy or download the source.
+3. For several files, follow **Working with the Companion Repository** in the book. Keep the reference checkout separate from your lab workspace and retain the file paths when copying.
+
+Use the book for prerequisites, implementation steps, expected results, recovery and cleanup. The repository supplies source files, configuration, lab fixtures and tests.
 
 ## License
 

@@ -1,26 +1,13 @@
 # Project 08 · Application Log Analysis Engine
 
-Normalize JSON Lines and compare normal and incident datasets. Start with [`bin/logctl`](bin/logctl).
+Open [`bin/logctl`](bin/logctl) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
 
-## Run the lab
+## Supporting files
 
-From the repository root, run:
+- [Additional commands](bin/) — [`run-log-analysis`](bin/run-log-analysis)
+- [Modules](lib/) — [`analysis.jq`](lib/analysis.jq), [`common.sh`](lib/common.sh), [`filter.jq`](lib/filter.jq), [`ingest.sh`](lib/ingest.sh), [`normalize.jq`](lib/normalize.jq)
+- [Configuration](config/) — [`thresholds.json`](config/thresholds.json)
+- [Fixtures](fixtures/) — [`generate-fixtures.sh`](fixtures/generate-fixtures.sh)
+- [Validation](tests/) — [`test-logctl.sh`](tests/test-logctl.sh)
 
-```bash
-cd projects/project-08
-./fixtures/generate-fixtures.sh
-./bin/logctl validate fixtures/normal/application.jsonl
-./bin/logctl summary fixtures/incident/application.jsonl
-```
-
-Normal validation reports 20 valid records. The incident summary aggregates application events.
-
-## Verify the project
-
-From this project directory:
-
-```bash
-./tests/test-logctl.sh
-```
-
-[All projects](../) · [Lab setup and troubleshooting](../../resources/)
+[All projects](../) · [Companion home](../../)

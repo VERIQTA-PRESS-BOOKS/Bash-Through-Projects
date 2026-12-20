@@ -1,36 +1,14 @@
 # Project 14 · API Health Monitoring and Reporting System
 
-Compare transport, HTTP, response-validation, and application-health results. Start with [`bin/apimon`](bin/apimon).
+Open [`bin/apimon`](bin/apimon) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
 
-## Run the lab
+## Supporting files
 
-From the repository root, start the fixture in one terminal:
+- [Additional commands](bin/) — [`compare-reports`](bin/compare-reports), [`scheduled-monitor`](bin/scheduled-monitor)
+- [Modules](lib/) — [`assessment.sh`](lib/assessment.sh), [`common.sh`](lib/common.sh), [`controller.sh`](lib/controller.sh), [`report.sh`](lib/report.sh), [`request.sh`](lib/request.sh), [`validation.sh`](lib/validation.sh), [`worker.sh`](lib/worker.sh)
+- [Configuration](config/) — [`endpoints.json`](config/endpoints.json)
+- [Fixtures](fixtures/) — [`api-server.py`](fixtures/api-server.py)
+- [Experiments](experiments/) — [`consume-monitoring.sh`](experiments/consume-monitoring.sh), [`worker-failure.sh`](experiments/worker-failure.sh)
+- [Validation](tests/) — [`test-apimon.sh`](tests/test-apimon.sh)
 
-```bash
-python3 projects/project-14/fixtures/api-server.py
-```
-
-In a second terminal at the repository root, run:
-
-```bash
-cd projects/project-14
-./bin/apimon validate
-./bin/apimon check inventory
-APIMON_LAB_TOKEN=lab-demo-token ./bin/apimon run --jobs 3 --format json
-```
-
-The inventory check is healthy. The mixed baseline includes failures and returns exit 2. The token shown here belongs to the local fixture.
-
-## Verify the project
-
-From this project directory:
-
-```bash
-./tests/test-apimon.sh
-```
-
-[Fixture server](fixtures/api-server.py) · [Endpoint configuration](config/endpoints.json)
-
-Restart the fixture before repeating the transient-failure example to reset its request counter. Stop it with Ctrl+C after the tests.
-
-[All projects](../) · [Lab setup and troubleshooting](../../resources/)
+[All projects](../) · [Companion home](../../)

@@ -151,7 +151,7 @@ manifest=$1
 shift
 
 MAX_JOBS=2
-POLICY=continue
+POLICY="continue"
 OUTPUT_DIR="$APP_ROOT/reports"
 
 while (( $# > 0 ))

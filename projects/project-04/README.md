@@ -1,26 +1,11 @@
 # Project 04 · Automated Batch File Processing Utility
 
-Process a controlled batch of incoming files and inspect the results. Start with [`batch-processor.sh`](batch-processor.sh).
+Open [`batch-processor.sh`](batch-processor.sh) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
 
-## Run the lab
+## Supporting files
 
-From the repository root, run:
+- [Fixtures](fixtures/) — [`create-fixtures.sh`](fixtures/create-fixtures.sh)
+- [Experiments](experiments/) — [`for-demo.sh`](experiments/for-demo.sh), [`until-demo.sh`](experiments/until-demo.sh), [`while-demo.sh`](experiments/while-demo.sh)
+- [Validation](tests/) — [`test-batch.sh`](tests/test-batch.sh)
 
-```bash
-cd projects/project-04
-mkdir -p incoming processed rejected logs
-./fixtures/create-fixtures.sh
-./batch-processor.sh
-```
-
-The fixture directory includes accepted and rejected inputs. Exit 1 is expected for this mixed batch. Review the resulting summary and the files written under the project workspace.
-
-## Verify the project
-
-From this project directory:
-
-```bash
-./tests/test-batch.sh
-```
-
-[All projects](../) · [Lab setup and troubleshooting](../../resources/)
+[All projects](../) · [Companion home](../../)

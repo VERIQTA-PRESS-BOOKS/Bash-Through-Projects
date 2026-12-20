@@ -1,13 +1,16 @@
 #!/usr/bin/env bash
 
-readonly APIMON_VERSION="1.0.0"
+if [[ $(declare -p APIMON_VERSION 2>/dev/null) != "declare -r"* ]]
+then
+    readonly APIMON_VERSION="1.0.0"
 
-readonly EXIT_HEALTHY=0
-readonly EXIT_DEGRADED=1
-readonly EXIT_UNHEALTHY=2
-readonly EXIT_UNKNOWN=3
-readonly EXIT_USAGE=4
-readonly EXIT_INTERNAL=5
+    readonly EXIT_HEALTHY=0
+    readonly EXIT_DEGRADED=1
+    readonly EXIT_UNHEALTHY=2
+    readonly EXIT_UNKNOWN=3
+    readonly EXIT_USAGE=4
+    readonly EXIT_INTERNAL=5
+fi
 
 error_message() {
     printf 'apimon: %s\n' "$*" >&2
@@ -68,13 +71,11 @@ state_to_exit_status() {
             ;;
     esac
 }
-
 validate_concurrency() {
     local jobs=$1
 
     [[ "$jobs" =~ ^([1-9]|1[0-6])$ ]]
 }
-
 prepare_report_root() {
     local directory=$1
     local owner mode

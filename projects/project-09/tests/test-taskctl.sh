@@ -365,7 +365,6 @@ test_cancellation() {
     local pid
     local status
     local ready=0
-    local attempt
     local count
 
     "$APP" run fixtures/cancellation.json \
@@ -376,7 +375,7 @@ test_cancellation() {
 
     pid=$!
 
-    for attempt in {1..150}
+    for _ in {1..150}
     do
         count=$(
             grep -c 'Started task=' \

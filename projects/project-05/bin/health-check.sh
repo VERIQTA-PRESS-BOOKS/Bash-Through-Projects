@@ -16,7 +16,8 @@ log_file=${HEALTH_LOG:-"$project_dir/logs/health-check.log"}
 
 config_file=${HEALTH_CONFIG:-"$project_dir/fixtures/application.conf"}
 
-service_report=${HEALTH_REPORT:-"$project_dir/fixtures/service-report.txt"}
+default_report="$project_dir/fixtures/service-report.txt"
+service_report=${HEALTH_REPORT:-"$default_report"}
 
 optional_config="$project_dir/fixtures/override.conf"
 

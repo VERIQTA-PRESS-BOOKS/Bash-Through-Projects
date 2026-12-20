@@ -1,4 +1,3 @@
-# Bash Through Projects
 # Project 06 — System information module
 
 collect_system_json() {

@@ -72,7 +72,7 @@ verify_release() {
     local version=$1
     local attempt
     local consecutive=0
-    local body_file
+    local body_file progress
 
     body_file=$(
         mktemp "$RUN_DIR/.response.XXXXXXXX"
@@ -84,8 +84,10 @@ verify_release() {
 
             ((consecutive += 1))
 
-            event VERIFY_PASS \
-                "Release $version: attempt $attempt, consecutive $consecutive" ||
+            progress="Release $version: attempt $attempt,"
+            progress+=" consecutive $consecutive"
+
+            event VERIFY_PASS "$progress" ||
                 {
                     rm -f -- "$body_file"
                     return 1

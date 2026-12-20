@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 
-# Bash Through Projects
 # Project 04 — Automated Batch File Processing Utility
 
 # Configure predictable filename discovery.
@@ -104,13 +103,13 @@ do
                     reason=valid
                 else
                     destination=rejected
-                    reason=invalid-header
+                    reason='invalid-header'
                 fi
 
             else
 
                 outcome=FAILED
-                reason=header-read-failed
+                reason='header-read-failed'
 
             fi
         fi
@@ -127,7 +126,7 @@ do
                   ( -e $target && ! -f $target ) ]]; then
 
                 outcome=CONFLICT
-                reason=unsafe-destination
+                reason='unsafe-destination'
 
             elif [[ -e $target ]]; then
 
@@ -139,15 +138,15 @@ do
                 case $comparison in
                     0)
                         outcome=SKIPPED
-                        reason=already-processed
+                        reason='already-processed'
                         ;;
                     1)
                         outcome=CONFLICT
-                        reason=different-content
+                        reason='different-content'
                         ;;
                     *)
                         outcome=FAILED
-                        reason=comparison-failed
+                        reason='comparison-failed'
                         ;;
                 esac
 
@@ -168,7 +167,7 @@ do
                 else
 
                     outcome=FAILED
-                    reason=copy-or-publication-failed
+                    reason='copy-or-publication-failed'
 
                 fi
 
@@ -176,13 +175,13 @@ do
 
                 if ! rm -- "$temporary"; then
                     outcome=FAILED
-                    reason=temporary-cleanup-failed
+                    reason='temporary-cleanup-failed'
                 fi
 
             else
 
                 outcome=FAILED
-                reason=temporary-creation-failed
+                reason='temporary-creation-failed'
 
             fi
         fi
@@ -238,7 +237,8 @@ done
 # Generate the final batch summary.
 
 printf \
-    'SUMMARY seen=%s processed=%s rejected=%s skipped=%s conflicts=%s failed=%s\n' \
+    'SUMMARY seen=%s processed=%s rejected=%s skipped=%s'\
+' conflicts=%s failed=%s\n' \
     "$seen" \
     "$processed" \
     "$rejected" \

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Bash Through Projects — Project 04
+# Project 04
 # Automated batch processing validation
 
 set -o pipefail
@@ -32,7 +32,8 @@ printf '==========================\n\n'
 
 # Prepare an independent workspace.
 
-if ! mkdir -p "$workspace"/{incoming,processed,rejected,logs}; then
+if ! mkdir -p \
+    "$workspace"/{incoming,processed,rejected,logs}; then
     exit 1
 fi
 
@@ -50,7 +51,8 @@ output=$(BATCH_ROOT="$workspace" \
 result=$?
 
 if (( result == 1 )) &&
-   [[ $output == *"SUMMARY seen=9 processed=4 rejected=2 skipped=3 conflicts=0 failed=0"* ]]; then
+   [[ $output == *'SUMMARY seen=9 processed=4 rejected=2 skipped=3 '\
+'conflicts=0 failed=0'* ]]; then
 
     printf 'PASS: Initial batch\n'
     passed=$((passed + 1))
@@ -126,7 +128,8 @@ output=$(BATCH_ROOT="$workspace" \
 result=$?
 
 if (( result == 0 )) &&
-   [[ $output == *"SUMMARY seen=9 processed=0 rejected=0 skipped=9 conflicts=0 failed=0"* ]]; then
+   [[ $output == *'SUMMARY seen=9 processed=0 rejected=0 skipped=9 '\
+'conflicts=0 failed=0'* ]]; then
 
     printf 'PASS: Repeat execution\n'
     passed=$((passed + 1))
@@ -195,7 +198,8 @@ output=$(BATCH_ROOT="$workspace/empty" \
 result=$?
 
 if (( result == 0 )) &&
-   [[ $output == *"SUMMARY seen=0 processed=0 rejected=0 skipped=0 conflicts=0 failed=0"* ]]; then
+   [[ $output == *'SUMMARY seen=0 processed=0 rejected=0 skipped=0 '\
+'conflicts=0 failed=0'* ]]; then
 
     printf 'PASS: Empty batch\n'
     passed=$((passed + 1))

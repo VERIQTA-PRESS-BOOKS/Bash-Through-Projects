@@ -1,26 +1,12 @@
 # Project 10 · Configuration Validation and Compliance Tool
 
-Evaluate a policy against a disposable fixture tree. Start with [`bin/configctl`](bin/configctl).
+Open [`bin/configctl`](bin/configctl) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
 
-## Run the lab
+## Supporting files
 
-From the repository root, run:
+- [Modules](lib/) — [`baseline.jq`](lib/baseline.jq), [`checks.sh`](lib/checks.sh), [`common.sh`](lib/common.sh), [`engine.sh`](lib/engine.sh), [`exceptions.jq`](lib/exceptions.jq), [`policy.jq`](lib/policy.jq)
+- [Fixtures](fixtures/) — [`create-lab.sh`](fixtures/create-lab.sh)
+- [Experiments](experiments/) — [`deployment-gate.sh`](experiments/deployment-gate.sh)
+- [Validation](tests/) — [`test-configctl.sh`](tests/test-configctl.sh)
 
-```bash
-cd projects/project-10
-./fixtures/create-lab.sh lab
-./bin/configctl validate policies/production.json
-./bin/configctl scan policies/production.json lab
-```
-
-The generated tree gives you a baseline for the book’s policy and drift experiments.
-
-## Verify the project
-
-From this project directory:
-
-```bash
-./tests/test-configctl.sh
-```
-
-[All projects](../) · [Lab setup and troubleshooting](../../resources/)
+[All projects](../) · [Companion home](../../)

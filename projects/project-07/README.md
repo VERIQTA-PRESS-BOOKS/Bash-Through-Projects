@@ -1,29 +1,15 @@
 # Project 07 · Automated Backup and Recovery Verification System
 
-Create, list, and verify a backup of a synthetic service dataset. Start with [`bin/backupctl`](bin/backupctl).
+Open [`bin/backupctl`](bin/backupctl) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
 
-## Run the lab
+## Supporting files
 
-From the repository root, run:
+- [Additional commands](bin/) — [`run-backup-cycle`](bin/run-backup-cycle)
+- [Modules](lib/) — [`backup.sh`](lib/backup.sh), [`common.sh`](lib/common.sh), [`manifest.sh`](lib/manifest.sh), [`restore.sh`](lib/restore.sh), [`retention.sh`](lib/retention.sh), [`verify.sh`](lib/verify.sh)
+- [Configuration](config/) — [`backup.conf`](config/backup.conf)
+- [Fixtures](fixtures/) — [`prepare-source.sh`](fixtures/prepare-source.sh)
+- [Experiments](experiments/) — [`create-retention-fixtures.sh`](experiments/create-retention-fixtures.sh)
+- [Validation](tests/) — [`test-backupctl.sh`](tests/test-backupctl.sh)
+- [Sample service files](source/)
 
-```bash
-cd projects/project-07
-mkdir -p -m 700 repository recovery evidence logs
-./fixtures/prepare-source.sh
-./bin/backupctl create
-./bin/backupctl list
-```
-
-The list contains the completed backup ID. Use that ID with the book’s verify and restore exercises. The regression suite includes a controlled restoration.
-
-## Verify the project
-
-From this project directory:
-
-```bash
-./tests/test-backupctl.sh
-```
-
-Git omits empty directories. Run the fixture preparation command before the restore exercise.
-
-[All projects](../) · [Lab setup and troubleshooting](../../resources/)
+[All projects](../) · [Companion home](../../)

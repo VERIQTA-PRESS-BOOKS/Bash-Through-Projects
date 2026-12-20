@@ -1,4 +1,3 @@
-# Bash Through Projects
 # Project 06 — Configuration validation module
 
 command_config() {
@@ -94,8 +93,9 @@ command_config() {
 
         case $key in
             APP_NAME)
-                if [[ ! $value =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]]; then
-                    cli_error "Line $line_number: invalid APP_NAME"
+                if [[ ! $value =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]];
+                then
+                    cli_error "Line $line_number: invalid $key"
                     errors=$((errors + 1))
                 fi
                 ;;
@@ -104,7 +104,7 @@ command_config() {
                     development|staging|production)
                         ;;
                     *)
-                        cli_error "Line $line_number: invalid ENVIRONMENT"
+                        cli_error "Line $line_number: invalid $key"
                         errors=$((errors + 1))
                         ;;
                 esac
@@ -122,7 +122,7 @@ command_config() {
                     DEBUG|INFO|WARN|ERROR)
                         ;;
                     *)
-                        cli_error "Line $line_number: invalid LOG_LEVEL"
+                        cli_error "Line $line_number: invalid $key"
                         errors=$((errors + 1))
                         ;;
                 esac

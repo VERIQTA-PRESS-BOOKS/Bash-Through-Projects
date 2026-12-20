@@ -15,7 +15,8 @@ restore_backup() (
     trap 'exit 130' INT
     trap 'exit 143' TERM
 
-    if [[ ! $destination_name =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$ ]]; then
+    if [[ ! $destination_name =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$ ]];
+    then
         fail "$EXIT_USAGE" "Invalid recovery directory name"
         exit "$?"
     fi
