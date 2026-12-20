@@ -1,14 +1,12 @@
 # Bash Through Projects
 
-Official companion to *Bash Through Projects — Implementation and Engineering Experience*, first edition, by Ann Ogechi Felix. Published by VERIQTA PRESS.
+## How to use this repository with the book
 
-Use this repository alongside the book to find the Bash scripts, configuration files, sample data, and tests for all fifteen projects. The book guides you through each build, from lab setup and a successful first run through failure recovery and cleanup.
-
-## Start here
+Open the project you’re working on in the book, then choose the same project number below. Use the book for the build sequence, expected results, recovery, and cleanup. Use the project page here to find the scripts, configuration files, fixtures, and tests called for in those steps.
 
 1. **Prepare your lab.** Follow *Preparing the Engineering Laboratory* in the book. Use the documented Ubuntu 24.04 LTS environment and check the prerequisites for your project.
-2. **Open your project below.** The project name takes you to its file index. The filename opens its main script or library. Select **Raw** on a file page to copy or download its contents.
-3. **Use the edition checkout for the walkthrough.** Follow *Working with the Companion Repository* in the book and check out the revision printed there. Keep the reference checkout separate from your lab workspace. If the book asks you to copy files, preserve their relative paths and executable permissions.
+2. **Open your project below.** Select the project name for its file index, or select the filename to open the main script or library. Choose **Raw** to copy or download a file.
+3. **Use the edition checkout for the walkthrough.** Follow *Working with the Companion Repository* in the book and check out the revision printed there. Keep the reference checkout separate from your lab workspace. When copying files into your lab, preserve their relative paths and executable permissions.
 4. **Build and verify in the book’s order.** Save each listing under the filename given in the walkthrough. Generate any required fixtures before running the tests. Compare your results with the expected output and exit status in the book, then follow its cleanup steps.
 
 ## Choose a project
