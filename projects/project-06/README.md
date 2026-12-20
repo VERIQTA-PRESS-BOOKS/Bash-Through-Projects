@@ -1,6 +1,6 @@
 # Project 06 · Professional Command-Line Application
 
-Open [`bin/opsctl`](bin/opsctl) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
+Open [`bin/opsctl`](bin/opsctl) and select **Raw** to copy or download it.
 
 ## Supporting files
 

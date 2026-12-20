@@ -1,6 +1,6 @@
 # Project 15 · CI/CD Deployment Verification and Rollback System
 
-Open [`bin/deployctl`](bin/deployctl) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
+Open [`bin/deployctl`](bin/deployctl) and select **Raw** to copy or download it.
 
 ## Supporting files
 

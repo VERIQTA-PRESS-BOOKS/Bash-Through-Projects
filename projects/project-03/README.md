@@ -1,6 +1,6 @@
 # Project 03 · Disk Usage Monitoring and Alerting Tool
 
-Open [`disk-monitor.sh`](disk-monitor.sh) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
+Open [`disk-monitor.sh`](disk-monitor.sh) and select **Raw** to copy or download it.
 
 ## Supporting files
 

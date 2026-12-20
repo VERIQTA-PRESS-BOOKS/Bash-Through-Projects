@@ -1,6 +1,6 @@
 # Project 07 · Automated Backup and Recovery Verification System
 
-Open [`bin/backupctl`](bin/backupctl) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
+Open [`bin/backupctl`](bin/backupctl) and select **Raw** to copy or download it.
 
 ## Supporting files
 

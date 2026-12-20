@@ -1,6 +1,6 @@
 # Project 09 · Concurrent Task Execution Manager
 
-Open [`bin/taskctl`](bin/taskctl) and select **Raw** to copy or download it. For a project with multiple files, use the checkout described in the book so that paths and executable permissions are preserved. Keep the directory structure when copying files into your lab workspace.
+Open [`bin/taskctl`](bin/taskctl) and select **Raw** to copy or download it.
 
 ## Supporting files
 
