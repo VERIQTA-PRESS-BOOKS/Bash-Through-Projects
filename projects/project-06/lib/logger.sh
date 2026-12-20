@@ -1,4 +1,3 @@
-# Bash Through Projects
 # Project 05 — Reusable Bash Logging Library
 #
 # Import this file using source.
